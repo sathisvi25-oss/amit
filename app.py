@@ -30,7 +30,7 @@ load_dotenv()
 # code. If not set, they default to your local model folder.
 CNN_MODEL_PATH = os.getenv(
     "CNN_MODEL_PATH",
-    r"D:\sathish_work\cnn_underground\models\underwater_cnn.onnx",
+    r"models/underwater_cnn.onnx",
 )
 
 CLASS_PATH = os.getenv(
