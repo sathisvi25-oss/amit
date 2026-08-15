@@ -35,7 +35,7 @@ CNN_MODEL_PATH = os.getenv(
 
 CLASS_PATH = os.getenv(
     "CLASS_PATH",
-    r"models\classes.json",
+    r"models/classes.json",
 )
 
 # Hugging Face CLIP
